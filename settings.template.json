@@ -1,0 +1,20 @@
+{
+  "_comment": "Шаблон: install.py дописывает эти поля в ~/.claude/settings.json, ничего своего там не стирая. {{HOME}} и {{VAULT}} подставляются при установке. Хуки SessionStart (память Obsidian и проверка FreeLLMAPI) install.py добавляет сам.",
+  "includeCoAuthoredBy": false,
+  "env": {
+    "GATEGUARD_BASH_ROUTINE_DISABLED": "1",
+    "ECC_DISABLED_HOOKS": "pre:edit-write:gateguard-fact-force,pre:observe,post:observe:continuous-learning",
+    "GATEGUARD_EXEMPT_GLOBS": "{{HOME}}/AppData/Local/Temp/claude/**,{{VAULT}}/**,{{HOME}}/.claude/scripts/**,{{HOME}}/Documents/3D/**"
+  },
+  "enabledPlugins": {
+    "caveman@caveman": true
+  },
+  "extraKnownMarketplaces": {
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      }
+    }
+  }
+}

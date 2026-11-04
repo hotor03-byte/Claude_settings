@@ -1,0 +1,58 @@
+{
+  "_comment": "Цепочки моделей FreeLLMAPI для fl-code / fl-review / fl-doc. Первая модель — основная, остальные — запасные; модель с исчерпанной квотой fl_common сам уводит в конец до сброса (delegation-reports/fl-cooldown.json). Правило: одна модель на общую квоту поставщика — если у поставщика квота общая на аккаунт (xKiro: все Qwen и Mistral), в цепочке только его лучшая модель. У Google и OVH лимит на каждую модель — можно несколько. light — лёгкие модели со своими квотами для коротких текстов (сообщение коммита, строка журнала), без auto. Замеры автора (28.10–03.11.2026): код со скрытыми тестами — qwen3.8-max, qwen3.5-397b, gpt-oss-120b 17–19 из 19; обзор кода лучше всех gpt-oss-120b и qwen3.8-max; mistral-code пишет код хорошо, а обзор плохо. Имена моделей в FreeLLMAPI иногда меняются — при сплошных ошибках сверить с list_models и поправить здесь.",
+  "code": [
+    "qwen3.8-max",
+    "qwen3.5-397b",
+    "qwen3-coder",
+    "gpt-oss-120b",
+    "dots3-note-preview",
+    "gemini-3-flash-preview",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "mistral-code",
+    "auto"
+  ],
+  "review": [
+    "gpt-oss-120b",
+    "qwen3.8-max",
+    "qwen3-coder",
+    "qwen3.5-397b",
+    "gemini-3-flash-preview",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "dots3-note-preview",
+    "mistral-code",
+    "auto"
+  ],
+  "verify": [
+    "qwen3.8-max",
+    "gpt-oss-120b",
+    "qwen3-coder",
+    "qwen3.5-397b",
+    "gemini-3-flash-preview",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "dots3-note-preview",
+    "mistral-code",
+    "auto"
+  ],
+  "doc": [
+    "qwen3.8-max",
+    "gpt-oss-120b",
+    "qwen3.5-397b",
+    "qwen3-coder",
+    "dots3-note-preview",
+    "gemini-3-flash-preview",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "mistral-code",
+    "auto"
+  ],
+  "light": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "qwen3.7-flash",
+    "aion-3.0-mini",
+    "qwen-sea-lion-v4.5-27b"
+  ]
+}
